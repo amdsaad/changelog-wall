@@ -19,6 +19,7 @@ Stack decided (`docs/adr/0001-stack.md`): static Nuxt 4 site (`nuxt generate`) w
 - Save agreed designs and plans as Markdown in `docs/`.
 - Commit on a feature branch; push, merge or deploy only with the owner's OK.
 - Browser checks: serve over HTTP, screenshots under `.playwright-mcp/`.
+- Dev URL: run `node scripts/dev.mjs --print`; never assume localhost:3000.
 
 ## Agent skills
 
